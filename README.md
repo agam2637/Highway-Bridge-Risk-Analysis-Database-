@@ -20,3 +20,12 @@ My primary responsibilities included:
 - Technical report writing and documentation
 - Interpretation of analytical results
 - Presentation of findings and recommendations
+
+Dataset
+--------
+The original project data package exceeds 300 MB and includes multiple
+transportation and infrastructure datasets.
+
+Due to file size limitations, the raw datasets are not included in
+this repository. Data sources and references are documented in the
+project report.
